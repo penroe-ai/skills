@@ -74,7 +74,7 @@ Some news is about the client, not one project's work: how a call with them went
 3. Draft it in the person's words, and show it with the account's name. Wait for them to confirm, as in step 4 above.
 4. Post it with `post_status_update` and account_id, or reply to one of the account's updates with reply_to as well.
 
-Penroe reads an account update for the account's contacts, facts and client sentiment, and never changes a project, task or date from it. Put project news on the project. An account update takes no item and no source: say what it is based on in the text. These updates are internal and never shared with the client. If the tool says the account was not found, tell the person updates about that account aren't available to them.
+Penroe reads an account update for the account's contacts, memories and client sentiment, and never changes a project, task or date from it. Put project news on the project. An account update takes no item and no source: say what it is based on in the text. These updates are internal and never shared with the client. If the tool says the account was not found, tell the person updates about that account aren't available to them.
 
 ## Recurring updates
 
