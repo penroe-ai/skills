@@ -1,6 +1,6 @@
 ---
 name: update-project
-description: Brings a live Penroe project in line with new information, whether a document (change order, meeting notes, revised plan, client email) or a free-text update in the person's own words. Also catches up a project that has fallen behind: audits overdue tasks against what people say and what the project's shared mail and meetings show, proposes quick fixes, and recommends sharing rules for missing mail. Use when someone says a project needs updating, is out of date, or has too many overdue tasks.
+description: Brings a live Penroe project in line with new information, whether a document (change order, meeting notes, revised plan, client email) or a free-text update in the person's own words. Also catches up a project that has fallen behind: audits overdue tasks against what people say and what the project's shared mail and meetings show, proposes quick fixes, and recommends sharing rules for missing mail. Use when someone says a project needs updating, shares news that changes the plan, scope, dates or owners, asks to reflect a meeting or change order in Penroe, or says a project is out of date or has too many overdue tasks.
 ---
 
 # Update a project

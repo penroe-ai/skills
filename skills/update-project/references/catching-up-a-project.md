@@ -35,7 +35,7 @@ What you can't see isn't evidence of nothing. A member's own unshared mail and m
 - **Done.** The person said it is finished, or a shared record says so in its own words about that task. Cite the quote.
 - **Under way.** Begun and not finished, by the person's words or a record. Move it to in progress. Starting isn't finishing.
 - **Dropped.** The person says it is no longer needed. Cancel only on their word.
-- **Still to do, now late.** It is open and the date has passed. Leave it open. Move its date only when the person gives a new one, and then use the forecast date basis, never a Committed date.
+- **Still to do, now late.** It is open and the date has passed. Leave it open. Change nothing about its date unless the person gives a new one. A new expected date with no re-plan is a forecast note on the task (`post_item_update`); a re-planned date changes the working date with `save_task`, after `preview_schedule_change`. Never change a Committed date here.
 - **Unclear.** No word and no record. Leave it alone and list it. Don't guess from the date, the title, or the fact that its neighbours are done.
 
 Rules that decide the close calls:
