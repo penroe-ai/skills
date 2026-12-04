@@ -1,11 +1,16 @@
 ---
 name: update-project
-description: Brings a live Penroe project in line with new information such as a change order, meeting notes, a revised plan, a client email or a conversation. Proposes the exact changes to tasks, deliverables, phases, milestones, risks, contacts and the project team, cited to the source, and applies them only after confirmation. Use when someone says a project needs updating, shares news that changes the plan, scope, dates or owners, or asks to reflect a meeting or change order in Penroe.
+description: Brings a live Penroe project in line with new information, whether a document (change order, meeting notes, revised plan, client email) or a free-text update in the person's own words. Also gets a project up to date when it has fallen behind, from a bare request like "bring this project up to date": finds what is likely out of date across tasks, deliverables, milestones, phases and the project's own dates, checks it against the project's shared mail and meetings, fixes a missing sharing rule first, groups what is left to ask about, and proposes quick fixes. Use when someone says a project needs updating, shares news that changes the plan, scope, dates or owners, asks to reflect a meeting or change order in Penroe, or says a project is out of date or has too many overdue tasks.
 ---
 
 # Update a project
 
 Bring the project in line with what the person tells you or gives you, without changing anything the source doesn't support. Every change is proposed first, cited to the source, and applied only after the person confirms it.
+
+There are two jobs. Pick one in step 1, because they start differently:
+
+- **New information.** The person gives you a document or tells you something in their own words, and the project should reflect it. Follow the steps below.
+- **Catching up.** The project has fallen behind: tasks are overdue that are probably done, and the person wants it current without reviewing every task by hand. They may give nothing more than "bring it up to date". Read [catching-up-a-project.md](references/catching-up-a-project.md) and follow it. It looks for what is likely out of date, fixes a missing sharing rule first, and reuses the steps below for proposing, confirming and applying.
 
 The tools named here come from the Penroe connector. Read [how-penroe-models-work.md](references/how-penroe-models-work.md) for the meaning of dates, risks and blockers, and [judging-status-and-risk.md](references/judging-status-and-risk.md) before proposing a status, risk or blocker change.
 
@@ -20,6 +25,8 @@ The tools named here come from the Penroe connector. Read [how-penroe-models-wor
 ```
 
 ## 1. Understand what kind of change this is
+
+First, which job is it? A document, or something the person tells you, such as "the mockup is approved and Sam is out next week", is new information, and a free-text message is a source like any other: quote it and cite it. "This project is out of date", "I have dozens of overdue tasks" or "bring it up to date" is catching up. When one message does both, handle the new information first, then offer the catch-up.
 
 Ask, if the source doesn't make it clear:
 
@@ -70,6 +77,7 @@ For each item, cite the source with a short quote. Then:
 - Read each tool's input schema before calling it; names differ from tool to tool. `get_project` takes the project's id (or exact title), not a project id field. `preview_schedule_change` takes the entity type, the item's id and the new date. `post_status_update` takes the project, the update as markdown, and, for an update on an item, the item's kind and its id or key. `post_item_update` names each item by that item's own id field (a task id, risk id or milestone id).
 
 - Keep the parity sharing rule. If the person asks to turn it off, say what it does and recommend keeping it; turn it off only after they confirm again.
+- Overdue isn't done. A task past its date with no word and no shared record stays open, and goes on a list of questions, never into a bulk close.
 - "It's running late" is a risk or a forecast note, never a quiet change to the plan.
 - A risk closes on evidence that its conditions are gone, never because it went quiet. Partly mitigated isn't resolved.
 - Starting isn't finishing, and "should be done Friday" isn't done. Leave ambiguous items open.
