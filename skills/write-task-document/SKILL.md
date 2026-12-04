@@ -1,6 +1,6 @@
 ---
 name: write-task-document
-description: Writes the document a Penroe task calls for, such as a kickoff agenda, change order, handoff note, client memo, plan or report, from the project's facts. Confirms the plan first, drafts with gaps shown rather than guessed, and sends the finished document back to the project with any facts the person corrected. Use when someone opens a task or project from Penroe and asks for help writing the document it needs, or asks to write, draft or prepare a document for a Penroe task or project.
+description: Writes the document a Penroe task calls for, such as a kickoff agenda, change order, handoff note, client memo, plan or report, from the project's facts. Confirms the plan first, drafts with gaps shown rather than guessed, and sends the finished document back to the project with anything the person corrected. Use when someone opens a task or project from Penroe and asks for help writing the document it needs, or asks to write, draft or prepare a document for a Penroe task or project.
 ---
 
 # Write a task's document
