@@ -32,7 +32,7 @@
 
 ## Corrections the person made
 
-When the person said a fact from Penroe was missing or wrong, list it as a short statement in their words when you send the document back. Penroe remembers it for them.
+When the person said something from Penroe was missing or wrong, list it as a short statement in their words when you send the document back. Penroe saves it as a memory for them.
 
 When the person says a correction should apply beyond this document ("always lead client updates with the decision"), send it as a reusable correction. It goes to whoever manages the firm's plays for approval and changes nothing until then. Write it as:
 

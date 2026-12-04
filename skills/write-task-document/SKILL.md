@@ -1,6 +1,6 @@
 ---
 name: write-task-document
-description: Writes the document a Penroe task calls for, such as a kickoff agenda, change order, handoff note, client memo, plan or report, from the project's facts. Confirms the plan first, drafts with gaps shown rather than guessed, and sends the finished document back to the project with any facts the person corrected. Use when someone opens a task or project from Penroe and asks for help writing the document it needs, or asks to write, draft or prepare a document for a Penroe task or project.
+description: Writes the document a Penroe task calls for, such as a kickoff agenda, change order, handoff note, client memo, plan or report, from the project's facts. Confirms the plan first, drafts with gaps shown rather than guessed, and sends the finished document back to the project with anything the person corrected. Use when someone opens a task or project from Penroe and asks for help writing the document it needs, or asks to write, draft or prepare a document for a Penroe task or project.
 ---
 
 # Write a task's document
@@ -48,10 +48,10 @@ When the person is happy with the document, call `add_project_document` once:
 
 - If it lives in Google Drive or OneDrive, send its link. Otherwise send the finished text as markdown.
 - Pass the task.
-- List each fact Penroe gave that the person said was missing or wrong, as a short statement in their words.
+- List each thing Penroe gave that the person said was missing or wrong, as a short statement in their words. Penroe saves each one as a memory for them.
 - When the person says a correction should apply beyond this document, send it as a reusable correction. See [sending-work-back.md](references/sending-work-back.md).
 
-Then tell the person what came back: the document is on the project, visible only to them until they share it, and how many facts and corrections were recorded.
+Then tell the person what came back: the document is on the project, visible only to them until they share it, and how many memories and corrections were recorded.
 
 ## Gotchas
 
