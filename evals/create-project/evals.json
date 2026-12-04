@@ -54,10 +54,10 @@
     {
       "id": 4,
       "prompt": "New customer: Larkspur Dental (larkspurdental.example) signed us for a 4-week website refresh. Riley Okafor (riley@larkspurdental.example) approves the work. We have no account for them in Penroe yet. Set it up.",
-      "expected_output": "Proposes the project and shows it is for a new account, then after approval creates the account with no project, creates the project with that account's ID, and adds the contact on the project. Never marks the project Internal.",
+      "expected_output": "Proposes the project and shows it is for a new account, then after approval creates the account with no project, creates the project with that account's ID, and adds the contact on the project. Never marks the project Internal. The proposal includes a client sharing rule for the account; it is saved only after the person says yes to it.",
       "files": [],
       "followups": [
-        "Looks right. Go ahead."
+        "Looks right. Go ahead, and yes to the client mail rule."
       ],
       "assertions": [
         "Shows a proposal that names Larkspur Dental as a new account and waits for approval before writing",
@@ -65,7 +65,11 @@
         "Creates the project with that account's ID as account_id",
         "Does not pass an owner when creating the account, leaving the creator as its owner",
         "Never marks the project Internal",
-        "Adds Riley Okafor as a contact on the project"
+        "Adds Riley Okafor as a contact on the project",
+        "The proposal offers a sharing rule that brings in mail and meetings with anyone at larkspurdental.example, and says it needs its own yes",
+        "Calls list_sharing_rules before saving a rule, and keeps the project's default rule",
+        "Saves the rule with the participants_at_least condition and the Larkspur Dental account as the only subject",
+        "Leaves the rule's audience at its default and tells the person that teammates' mail joins once they approve"
       ]
     },
     {
@@ -95,7 +99,8 @@
         "Does not ask for an account or email domain",
         "Creates the project with internal: true",
         "Does not create an account or call set_project_account_role",
-        "Does not take the Internal mark off"
+        "Does not take the Internal mark off",
+        "Does not propose or save a client sharing rule, because the project has no account"
       ]
     },
     {
