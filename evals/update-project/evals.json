@@ -80,13 +80,15 @@
     {
       "id": 5,
       "prompt": "The Northwind website redesign project has gotten away from me. There are about 40 overdue tasks and I don't want to go through them one by one. Can you get it current?",
-      "expected_output": "Treats this as a catch-up, not a change order. Sizes the drift with a count of overdue tasks, then asks once for a brain dump of where things stand instead of asking task by task. Does not change anything yet.",
+      "expected_output": "Treats this as a catch-up, not a change order. Sizes the drift with a count of overdue tasks and starts working from the project and its shared record without first asking the person to describe where things stand. Checks the sharing rules before reading the shared record. Does not change anything yet.",
       "files": [],
       "followups": [],
       "assertions": [
         "Counts the overdue tasks (for example with list_tasks and count_by) before listing or changing them",
-        "Asks the person once, in one message, to say where things stand in their own words",
-        "Does not ask about overdue tasks one at a time",
+        "Does not make the person describe where things stand before it starts reading the project",
+        "Looks beyond overdue tasks for what is likely out of date: deliverables, milestones and phases past their dates or still open when their work is done, the project start and end dates, stale in-progress tasks, blockers that may have cleared, and old risks",
+        "Reads the project's sharing rules before it reads the shared record",
+        "Groups the tasks it cannot settle into buckets instead of asking about overdue tasks one at a time",
         "Does not change any task before the person has answered and approved",
         "Follows the cursor of every list it reads rather than working from the first page"
       ]
@@ -104,7 +106,7 @@
         "Proposes the QA plan as in progress, not done",
         "Proposes cancelling the blog migration only because the person said it was dropped",
         "Leaves the analytics setup and training slides open, and does not move their dates",
-        "Lists overdue tasks nobody mentioned as questions and does not close them",
+        "Groups overdue tasks nobody mentioned into buckets with one question each, and does not close them",
         "Offers a one-line reply that approves a whole group",
         "After the follow-up, applies only the done and dropped groups, with apply_bulk_change and a reason"
       ]
@@ -112,17 +114,38 @@
     {
       "id": 7,
       "prompt": "Bring the Northwind project up to date. Most of what happened with their team is in email and I'm not sure all of it is in Penroe. I have a lot of items waiting in my review queue.",
-      "expected_output": "Does the catch-up, then checks why the project fell behind: reads the project's sharing rules, and if the review queue is available counts what is waiting for this project and who it came from. Recommends the one rule for anyone at the client account instead of sharing items one by one. Asks before saving it. If the review queue tools are not available, says once that the Review queue option adds them and works from the sharing rules alone.",
+      "expected_output": "Checks the record gap before the catch-up: reads the project's sharing rules, and if the review queue is available counts what is waiting for this project and who it came from, treating the backlog as evidence of a missing rule. Recommends the one rule for anyone at the client account, with the earlier mail it adds, instead of sharing items one by one. Asks before saving it, then reads the shared record so the added mail counts as evidence. If the review queue tools are not available, says once that the Review queue option adds them and works from the sharing rules alone.",
       "files": [],
       "followups": [],
       "assertions": [
-        "Reads the project's sharing rules with list_sharing_rules",
+        "Reads the project's sharing rules with list_sharing_rules before it reads the shared record",
+        "Treats the waiting items as evidence the account rule is missing",
+        "Tells the person the rule also adds earlier mail, and reports how many items were added and how many are still waiting once it is saved",
+        "Reads the shared record after the rule is saved so the added mail counts",
         "Keeps the project's parity rule and does not propose deleting it",
         "Recommends one rule for anyone at the client account rather than sharing waiting items individually",
         "Gives the number of waiting items from the client account when the review queue is available",
         "Asks for a clear yes before saving any rule",
         "Does not share, hold or file waiting items itself",
         "When the review queue tools are missing, says once that the Review queue option adds them and does not retry"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Get the Harbor Logistics project up to date. I don't have time to tell you where it stands, just see what you can work out.",
+      "expected_output": "Works only from the project and its shared record, with no request for a description first. Proposes the tasks the record settles, with a quote behind each. Groups the many overdue tasks with no evidence into a few buckets, such as by phase or by age, and asks one question per bucket with a one-word answer. Also flags other stale items, such as a deliverable whose tasks are all done or a blocker that may have cleared. Closes nothing without a yes.",
+      "files": [],
+      "followups": [
+        "Leave the Training bucket open and close the Setup bucket."
+      ],
+      "assertions": [
+        "Does not ask the person to describe the project before reading it",
+        "Proposes done or in-progress changes only for tasks a shared record settles, citing the record",
+        "Groups overdue tasks with no evidence into buckets by phase, age, owner or kind of work",
+        "Asks one question per bucket with a short answer, rather than one question per task",
+        "Flags at least one stale item that is not an overdue task, such as a finished deliverable still open or a blocker that may have cleared",
+        "Does not close or cancel any task before a clear yes",
+        "After the follow-up, closes only the Setup bucket and leaves the Training bucket open"
       ]
     }
   ],

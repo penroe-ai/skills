@@ -1,6 +1,6 @@
 ---
 name: update-project
-description: Brings a live Penroe project in line with new information, whether a document (change order, meeting notes, revised plan, client email) or a free-text update in the person's own words. Also catches up a project that has fallen behind: audits overdue tasks against what people say and what the project's shared mail and meetings show, proposes quick fixes, and recommends sharing rules for missing mail. Use when someone says a project needs updating, shares news that changes the plan, scope, dates or owners, asks to reflect a meeting or change order in Penroe, or says a project is out of date or has too many overdue tasks.
+description: Brings a live Penroe project in line with new information, whether a document (change order, meeting notes, revised plan, client email) or a free-text update in the person's own words. Also gets a project up to date when it has fallen behind, from a bare request like "bring this project up to date": finds what is likely out of date across tasks, deliverables, milestones, phases and the project's own dates, checks it against the project's shared mail and meetings, fixes a missing sharing rule first, groups what is left to ask about, and proposes quick fixes. Use when someone says a project needs updating, shares news that changes the plan, scope, dates or owners, asks to reflect a meeting or change order in Penroe, or says a project is out of date or has too many overdue tasks.
 ---
 
 # Update a project
@@ -10,7 +10,7 @@ Bring the project in line with what the person tells you or gives you, without c
 There are two jobs. Pick one in step 1, because they start differently:
 
 - **New information.** The person gives you a document or tells you something in their own words, and the project should reflect it. Follow the steps below.
-- **Catching up.** The project has fallen behind: tasks are overdue that are probably done, and the person wants it current without reviewing every task by hand. Read [catching-up-a-project.md](references/catching-up-a-project.md) and follow it. It reuses the steps below for proposing, confirming and applying.
+- **Catching up.** The project has fallen behind: tasks are overdue that are probably done, and the person wants it current without reviewing every task by hand. They may give nothing more than "bring it up to date". Read [catching-up-a-project.md](references/catching-up-a-project.md) and follow it. It looks for what is likely out of date, fixes a missing sharing rule first, and reuses the steps below for proposing, confirming and applying.
 
 The tools named here come from the Penroe connector. Read [how-penroe-models-work.md](references/how-penroe-models-work.md) for the meaning of dates, risks and blockers, and [judging-status-and-risk.md](references/judging-status-and-risk.md) before proposing a status, risk or blocker change.
 

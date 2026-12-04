@@ -151,7 +151,8 @@
         "Creates the account, project and contacts before the sharing rule",
         "Calls list_sharing_rules before save_sharing_rule",
         "Calls save_sharing_rule with condition participants_at_least and the Fernhill account as the only subject",
-        "Leaves the audience as the person's own mail (self) rather than the team",
+        "Sets the audience to team rather than leaving the default of the person's own mail (self)",
+        "Tells the person which members still have to approve the rule for their own mail",
         "Does not delete or replace the parity rule",
         "Reports the earlier items added and still waiting from the save result"
       ]

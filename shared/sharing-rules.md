@@ -22,16 +22,16 @@ Keep it. It is the project's default, and almost every project depends on it. Do
 For a project with a client account, add one rule that brings in mail and meetings with anyone at that account: `save_sharing_rule` with `condition: participants_at_least` and the account as the only subject. Penroe matches the account by its email domain, so this one rule covers the client's whole team, including people who join later. It brings in most of what a client project needs, so recommend it whenever the project has an account.
 
 - Name the account, not its people one by one. A list of contacts misses anyone new and needs updating.
-- Leave the audience as self, the default. The rule then reads only the mail of the person who saves it.
+- Set the audience to team. The rule then covers every member's mail, each after that member approves it. Use self only as the exception (see below).
 - The account must already be on the project, with its real email domain. If the rule is refused because the account has no domain, fix the account first.
 - An internal project, with no account, doesn't need this rule.
 
 ## Whose mail a rule reads
 
-- **self** reads only the mail of the person who saved the rule. This is the default, and the right start.
-- **team** asks every project member to approve. It reads a member's mail only after that member approves it in Penroe, so for now it covers only the people who have. The result of `save_sharing_rule` lists who is still pending; tell the person, so a rule that seems to do little isn't mistaken for a broken one.
+- **team** asks every project member to approve. It reads a member's mail only after that member approves it in Penroe, so at first it covers only the people who have. The person who saves the rule approves for their own mail in the same step. The result of `save_sharing_rule` lists who is still pending; tell the person, so a rule that seems to do little isn't mistaken for a broken one. This is the audience to recommend, because a project's record is only as complete as the mail its members share, and a rule that covers one person leaves the rest of the team's client mail private.
+- **self** reads only the mail of the person who saved the rule. It is the exception: use it only when the person asks for a rule that covers just their own mail. The default when no audience is given is self, so always set team explicitly.
 
-Suggest team only when the person asks for the whole team's mail. Each teammate decides for their own mailbox, and you can't approve for them.
+Each teammate decides for their own mailbox, and you can't approve for them.
 
 ## Earlier mail
 
