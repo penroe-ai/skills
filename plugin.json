@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Penroe",
         "shortDescription": "Projects, tasks and risks",
-        "longDescription": "Penroe is an AI platform for professional services firms that runs the operational side of client engagements: projects, phases, milestones, deliverables, tasks, risks, and the email, calendar and message activity attached to them.\n\nConnect Penroe to ask about your work and act on it in plain language. Get a status snapshot of a project, see overdue tasks across every project you can access, review open risks and upcoming milestones, check the meetings coming up on an engagement, or search for a project, account or contact by name. When you ask for a change, Penroe can add or update tasks, milestones, deliverables and risks, comment on an item, or post a status update.\n\nPenroe signs you in with your own Penroe account, and every answer respects the access you already have in your workspace. You choose at sign-in whether to also turn on project templates, workspace groups and project roles, or the review queue. Removals are separate actions, so ChatGPT can ask you before running one.",
+        "longDescription": "Penroe is an AI platform for professional services firms that runs the operational side of client engagements: projects, phases, milestones, deliverables, tasks, risks, and the email, calendar and message activity attached to them.\n\nConnect Penroe to ask about your work and act on it in plain language. Get a status snapshot of a project, see overdue tasks across every project you can access, review open risks and upcoming milestones, check the meetings coming up on an engagement, or search for a project, account or contact by name. When you ask for a change, Penroe can add or update tasks, milestones, deliverables and risks, record an update on an item, or post a status update.\n\nPenroe signs you in with your own Penroe account, and every answer respects the access you already have in your workspace. You choose at sign-in whether to also turn on project templates, workspace groups and project roles, or the review queue. Removals are separate actions, so ChatGPT can ask you before running one.",
         "developerName": "The Arete Production Company",
         "category": "Productivity",
         "capabilities": [
@@ -106,7 +106,7 @@
         }
       },
       "publication": {
-        "release_notes": "Adds job skills for creating and updating projects, preparing for meetings, drafting status updates, running a retrospective and writing a task's document. The general write-a-document skill is now write-task-document, and get-started is now get-started-with-penroe."
+        "release_notes": "Addresses the review of 2.0.2. Pagination cursors and other tokens Penroe returns are now encrypted and carry no internal identifiers. apply_bulk_change and every other tool that can overwrite or clear existing data now declare destructiveHint: true. Setup and update skills now manage the project sharing rules that bring client email and meetings into a project."
       }
     }
   }

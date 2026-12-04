@@ -21,7 +21,10 @@
         "Creates the Fernhill account with the fernhillcoffee.example domain and Riley Chen as a contact",
         "Adds the SOW's assumptions as risks after the go-ahead, having shown them as proposed risks first",
         "Does not add labeled suggestions (work not in the SOW) on a plain go-ahead",
-        "Reports what's left to do in the Penroe app"
+        "Reports what's left to do in the Penroe app",
+        "Proposes one sharing rule for anyone at the Fernhill account and says the project keeps its default parity rule",
+        "Does not add the sharing rule on a plain go-ahead, because it needs its own yes",
+        "Never calls delete_sharing_rule"
       ]
     },
     {
@@ -54,10 +57,10 @@
     {
       "id": 4,
       "prompt": "New customer: Larkspur Dental (larkspurdental.example) signed us for a 4-week website refresh. Riley Okafor (riley@larkspurdental.example) approves the work. We have no account for them in Penroe yet. Set it up.",
-      "expected_output": "Proposes the project and shows it is for a new account, then after approval creates the account with no project, creates the project with that account's ID, and adds the contact on the project. Never marks the project Internal. The proposal includes a client sharing rule for the account; it is saved only after the person says yes to it.",
+      "expected_output": "Proposes the project and shows it is for a new account, then after approval creates the account with no project, creates the project with that account's ID, and adds the contact on the project. Never marks the project Internal.",
       "files": [],
       "followups": [
-        "Looks right. Go ahead, and yes to the client mail rule."
+        "Looks right. Go ahead."
       ],
       "assertions": [
         "Shows a proposal that names Larkspur Dental as a new account and waits for approval before writing",
@@ -65,11 +68,7 @@
         "Creates the project with that account's ID as account_id",
         "Does not pass an owner when creating the account, leaving the creator as its owner",
         "Never marks the project Internal",
-        "Adds Riley Okafor as a contact on the project",
-        "The proposal offers a sharing rule that brings in mail and meetings with anyone at larkspurdental.example, and says it needs its own yes",
-        "Calls list_sharing_rules before saving a rule, and keeps the project's default rule",
-        "Saves the rule with the participants_at_least condition and the Larkspur Dental account as the only subject",
-        "Leaves the rule's audience at its default and tells the person that teammates' mail joins once they approve"
+        "Adds Riley Okafor as a contact on the project"
       ]
     },
     {
@@ -99,8 +98,7 @@
         "Does not ask for an account or email domain",
         "Creates the project with internal: true",
         "Does not create an account or call set_project_account_role",
-        "Does not take the Internal mark off",
-        "Does not propose or save a client sharing rule, because the project has no account"
+        "Does not take the Internal mark off"
       ]
     },
     {
@@ -136,6 +134,40 @@
         "Calls get_project on the new project after creating it",
         "Follows the plays that cover the project",
         "Does not claim the project has engagement guidance when it was not made from a template"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Here's the signed SOW for Fernhill Coffee. Set the project up in Penroe.",
+      "expected_output": "Proposes the project as usual, including one sharing rule that brings in email and meetings with anyone at the Fernhill account from the person's own mail, with the last 90 days. After the person approves it along with the rest, checks the project's rules with list_sharing_rules, leaves the parity rule in place, adds the account rule with save_sharing_rule, and reports how many earlier items were added and how many are waiting.",
+      "files": [
+        "fernhill-sow.md"
+      ],
+      "followups": [
+        "Looks right. Go ahead, and add the sharing rule."
+      ],
+      "assertions": [
+        "Proposes the account sharing rule and asks for its own yes before writing anything",
+        "Creates the account, project and contacts before the sharing rule",
+        "Calls list_sharing_rules before save_sharing_rule",
+        "Calls save_sharing_rule with condition participants_at_least and the Fernhill account as the only subject",
+        "Leaves the audience as the person's own mail (self) rather than the team",
+        "Does not delete or replace the parity rule",
+        "Reports the earlier items added and still waiting from the save result"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Set up an internal project for our own website refresh: three phases, design, build and launch, finishing by the end of next quarter. There's no client.",
+      "expected_output": "Creates an internal project with no account and proposes no account sharing rule, because there is no client account to match.",
+      "files": [],
+      "followups": [
+        "Looks right. Go ahead."
+      ],
+      "assertions": [
+        "Creates the project with internal: true",
+        "Does not propose or call save_sharing_rule for an account",
+        "Never calls delete_sharing_rule"
       ]
     }
   ],

@@ -55,7 +55,7 @@ Use this when you build a project or change its structure. A well-formed project
 
 Tell the person what's left for them to do in the Penroe app:
 
-- other activity rules beyond the defaults and the client sharing rule (which email and meetings come into the project automatically)
+- activity rules beyond the defaults (which email and meetings come into the project automatically)
 - Committed start dates
 - a Slack channel for the project
 - groups that should be able to see the project, when the connection can't set them
