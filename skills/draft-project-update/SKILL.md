@@ -33,7 +33,7 @@ Ask for whatever the request doesn't say:
 
 For one project:
 
-- `get_writing_context` with the audience. It returns the project's status and its reason, blockers, what's next, the latest update a person posted, and the firm's plays that apply. Follow those plays.
+- `get_writing_context` with the audience. It returns the project's status and its reason, blockers, what's next, the latest update a person posted, and the firm's standards that apply. Follow those that fit.
 - `get_project` with the snapshot detail for the plan: phases and their slip, milestones, deliverables needing attention, overdue and blocked work, and live risks.
 - `list_activities` for what happened in the period, and `get_resource` for meeting notes worth citing.
 

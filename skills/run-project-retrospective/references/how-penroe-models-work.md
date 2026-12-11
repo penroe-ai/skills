@@ -64,7 +64,7 @@ Firms write down how their work is done, and Penroe hands it to you. Follow it f
 
 - **Agent notes** are a collapsed section at the end of a description: a line "+++ Agent notes", the notes, then a line "+++". On a task, deliverable, phase or milestone they say how to do that item's work. When you write a description, put detail meant only for agents there.
 - **Engagement guidance** is the Agent notes on the description of a template a project came from: how that kind of engagement is run. `get_project` returns it for every template the project was created from or had applied, read from the template each time, so it is always current. When you save a template, put how the engagement is run in the Agent notes of the template's own description.
-- **Plays** are the firm's standing practices ("when this happens, we do this"). `get_project` returns the ones that cover the project.
+- **Standards** are the firm's agreed practices ("when this happens, we do this"). `get_project` returns the ones most relevant to the project.
 
 ## What a person said comes first
 
