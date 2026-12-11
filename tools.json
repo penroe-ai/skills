@@ -136,6 +136,14 @@
       "retarget_exhaust_suggestion",
       "share_exhaust_item",
       "unresolve_review_decision"
+    ],
+    "Time": [
+      "adjust_time",
+      "delete_time_learning",
+      "get_time_report",
+      "get_waiting_report",
+      "list_time_learnings",
+      "save_time_learning"
     ]
   }
 }
