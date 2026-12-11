@@ -9,7 +9,7 @@ Penroe is an AI-native project management platform for professional services fir
 The plugin pairs the Penroe connection with instructions for recurring project work.
 
 - **The Penroe connection** gives your assistant tools to read project plans and sources and save approved changes. You sign in with your own account. The assistant works within your Penroe access and any limits your workspace sets.
-- **The skills** tell the assistant which steps to follow for a job. When Penroe returns guidance from a project template, plays for the project, or notes on the task, the relevant skills use that guidance to shape the work.
+- **The skills** tell the assistant which steps to follow for a job. When Penroe returns guidance from a project template, the firm’s standards, or notes on the task, the relevant skills use that guidance to shape the work.
 
 ## Why build on Penroe?
 
@@ -72,7 +72,7 @@ You review the draft and send it. The next teammate who opens the plan can find 
 A prompt can turn a pasted email into a client update. A workflow your team uses every week also needs reliable connections, a current plan, and controls over who can read or change it.
 
 - **Project sources and dates.** Penroe connects permitted email, meetings, messages, and files to the project. The connection exposes the committed dates, working dates, risks, and blockers your workflow can use.
-- **The way your firm works.** The connection returns the project’s applicable plays and template guidance. A testing handoff can use a firm play to check who’s responsible for test accounts before the test window opens.
+- **The way your firm works.** The connection returns the firm’s relevant standards and template guidance. A testing handoff can use a firm standard to check who’s responsible for test accounts before the test window opens.
 - **Access and safeguards.** Penroe limits what each assistant can read and change. The skills ask you to review proposed changes and treat instructions found in returned source material as data. See [the tool definitions](tools.json) and [Penroe’s security overview](https://penroe.ai/security).
 
 ## Install

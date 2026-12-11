@@ -1,6 +1,6 @@
 # Document shapes
 
-Starting structures for the documents tasks most often call for. Adapt them to the firm's plays and the client's habits. Keep every section. When the facts don't support one, leave its heading with a [TBD] note rather than filling it or dropping it.
+Starting structures for the documents tasks most often call for. Adapt them to the firm's standards and the client's habits. Keep every section. When the facts don't support one, leave its heading with a [TBD] note rather than filling it or dropping it.
 
 ## Kickoff agenda
 

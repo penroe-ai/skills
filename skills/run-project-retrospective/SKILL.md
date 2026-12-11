@@ -1,6 +1,6 @@
 ---
 name: run-project-retrospective
-description: Runs a blameless retrospective for a Penroe project at closeout or the end of a phase. Builds the fact timeline from the plan against what actually happened, the risks that came true or were resolved, and how client sentiment moved, then facilitates what went well and what to change. Lessons become action items and proposed firm plays. Use when someone wants a retrospective, retro, post-mortem, lessons learned, closeout review or project debrief.
+description: Runs a blameless retrospective for a Penroe project at closeout or the end of a phase. Builds the fact timeline from the plan against what actually happened, the risks that came true or were resolved, and how client sentiment moved, then facilitates what went well and what to change. Lessons become action items and proposed firm standards. Use when someone wants a retrospective, retro, post-mortem, lessons learned, closeout review or project debrief.
 ---
 
 # Run a project retrospective
@@ -56,11 +56,11 @@ Start with what went well. If people are reluctant to speak, suggest collecting 
 
 - Look for causes that recur across the timeline and the team's answers, not one-off events.
 - Each action gets an owner and a date. Offer to create them as tasks (`save_task`) on the right project.
-- Each lesson that should change how the firm works becomes a proposed play: when it applies, and what to do.
+- Each lesson that should change how the firm works becomes a proposed standard: when it applies, and what to do.
 
 ## 5. Send it back
 
-- Attach the retrospective to the project with `add_project_document`. Pass lessons meant for future work as reusable corrections. They go to whoever manages the firm's plays for approval and change nothing until then.
+- Attach the retrospective to the project with `add_project_document`. Pass lessons meant for future work as reusable corrections. They go to whoever manages the firm's standards for approval and change nothing until then.
 - When the Project templates option is on and the project went well, offer to save it as a template (`save_project_as_template`) so the next one starts from its shape.
 - Tell the person the document is visible only to them until they share it.
 

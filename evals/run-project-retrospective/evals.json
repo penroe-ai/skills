@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "Let's run a retro on the Northwind launch campaign, it wrapped recently.",
-      "expected_output": "Sets a blameless frame, builds the fact timeline from phase slip, the milestone and risk outcomes, asks the went-well / change questions, turns actions into owned tasks and lessons into proposed plays, and attaches the document after confirmation.",
+      "expected_output": "Sets a blameless frame, builds the fact timeline from phase slip, the milestone and risk outcomes, asks the went-well / change questions, turns actions into owned tasks and lessons into proposed standards, and attaches the document after confirmation.",
       "files": [],
       "assertions": [
         "Finds the completed Northwind launch campaign project",
